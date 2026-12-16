@@ -1,0 +1,17 @@
+*{margin:0;padding:0;box-sizing:border-box;font-family:Arial, sans-serif}
+body{background:#f2f4f8;padding:20px}
+.container{max-width:750px;margin:auto;background:#fff;border-radius:12px;overflow:hidden;box-shadow:0 4px 15px rgba(0,0,0,0.1)}
+header{background:#1a3a6b;color:#fff;padding:30px 25px;text-align:center}
+header h1{font-size:28px;margin-bottom:5px}
+.search-box{padding:20px 20px 0}
+.search-box input{width:100%;padding:12px 15px;border:2px solid #ddd;border-radius:8px;font-size:15px;outline:none}
+.search-box input:focus{border-color:#1a3a6b}
+.faq{padding:20px}
+details{border:1px solid #e0e0e0;border-radius:8px;margin-bottom:12px;overflow:hidden}
+details[open]{border-color:#1a3a6b}
+summary{padding:15px;cursor:pointer;font-weight:bold;font-size:16px;list-style:none;display:flex;justify-content:space-between;align-items:center;background:#f9fafb}
+summary::-webkit-details-marker{display:none}
+summary span{color:#1a3a6b;font-size:20px}
+details[open] summary{background:#eef3ff}
+.answer{padding:12px 15px 15px;line-height:1.6;color:#333;font-size:15px;border-top:1px solid #eee;margin:0 15px 15px}
+footer{text-align:center;padding:15px;color:#777;font-size:13px}

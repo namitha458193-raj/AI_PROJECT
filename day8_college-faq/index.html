@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>College FAQ</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="container">
+  <header>
+    <h1>🎓 College FAQ</h1>
+    <p>Frequently Asked Questions</p>
+  </header>
+
+  <div class="search-box">
+    <input type="text" id="search" placeholder="🔍 Search FAQ... e.g. library, bus, hostel" onkeyup="searchFAQ()">
+  </div>
+
+  <div class="faq" id="faqList">
+    <details><summary>📚 Library Timings <span>+</span></summary><div class="answer">The library is open <b>Monday to Saturday from 8:30 am to 6:00 pm</b>. It is closed on <b>Sundays and public holidays</b>.</div></details>
+    <details><summary>💸 Library Fines <span>+</span></summary><div class="answer">A late book costs <b>2 rupees per day</b>. A lost book must be replaced or paid for at its listed price.</div></details>
+    <details><summary>🎫 Exam Hall Ticket <span>+</span></summary><div class="answer">Download the hall ticket from the <b>student portal one week before exams</b>. Bring the <b>printed hall ticket and your college ID card</b> to the exam hall.</div></details>
+    <details><summary>✅ Attendance Rule <span>+</span></summary><div class="answer">Students need at least <b>75 percent attendance</b> in each subject to write the semester exam.</div></details>
+    <details><summary>🚌 Bus Pass <span>+</span></summary><div class="answer">Apply for a bus pass at the <b>transport office</b> with your <b>fee receipt and one photo</b>. A new pass takes <b>three working days</b>.</div></details>
+    <details><summary>🏠 Hostel Rules <span>+</span></summary><div class="answer">Hostel gates close at <b>8:30 pm</b>. Visitors may meet students in the visitor room from <b>4:00 pm to 6:00 pm on weekends</b>.</div></details>
+    <details><summary>📄 Bonafide Certificate <span>+</span></summary><div class="answer">Request a bonafide certificate at the <b>college office</b>. It is ready in <b>two working days</b>.</div></details>
+  </div>
+  <footer>College FAQ | Made-up Sample Data</footer>
+</div>
+
+<script>
+function searchFAQ(){
+  let input = document.getElementById("search").value.toLowerCase();
+  document.querySelectorAll("#faqList details").forEach(item => {
+    item.style.display = item.innerText.toLowerCase().includes(input) ? "" : "none";
+  });
+}
+</script>
+</body>
+</html>
