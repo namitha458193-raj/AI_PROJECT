@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>College FAQ Helper</title>
+    <link rel="stylesheet"
+          href="{{ url_for('static', filename='style.css') }}">
+</head>
+
+<body>
+
+    <h1>College FAQ Helper</h1>
+
+    <p>Welcome! Ask your college questions.</p>
+
+    <form method="POST">
+
+        <input
+            type="text"
+            name="question"
+            placeholder="Enter your question"
+            value="{{ question }}"
+            maxlength="300"
+            required
+        >
+
+        <button type="submit">Submit</button>
+
+    </form>
+
+    {% if answer %}
+        <h3>Answer:</h3>
+        <p>{{ answer }}</p>
+    {% endif %}
+
+</body>
+</html>

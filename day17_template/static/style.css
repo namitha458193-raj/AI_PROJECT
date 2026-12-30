@@ -1,0 +1,39 @@
+body {
+    font-family: Arial, sans-serif;
+    background: #eaf2f8;
+    text-align: center;
+    padding: 50px;
+}
+
+.container {
+    background: white;
+    max-width: 550px;
+    margin: auto;
+    padding: 30px;
+    border-radius: 12px;
+}
+
+h1 {
+    color: #174a7e;
+}
+
+input {
+    width: 90%;
+    padding: 12px;
+    margin: 15px 0;
+}
+
+button {
+    padding: 12px 25px;
+    background: #174a7e;
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+
+.answer {
+    background: #e3f2fd;
+    padding: 15px;
+    margin-top: 20px;
+    border-radius: 8px;
+}
